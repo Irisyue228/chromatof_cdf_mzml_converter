@@ -1,0 +1,4 @@
+netCDF4>=1.7,<2
+numpy>=2,<3
+psims==1.4.0
+lxml>=5,<7

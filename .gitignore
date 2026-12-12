@@ -1,0 +1,9 @@
+.DS_Store
+.build/
+dist/
+*.app/
+__pycache__/
+*.py[cod]
+*.cdf
+*.CDF
+*.mzML
